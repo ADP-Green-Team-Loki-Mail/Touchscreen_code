@@ -1,0 +1,161 @@
+
+/* Basic page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e9eef2;
+    color: #5ded5d;
+}
+
+/* Top bar containing robot name and battery */
+.top-bar {
+    background-color: #5ded5d;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 35px;
+}
+/* Team logo in top banner */
+.team-logo {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+}
+.top-bar h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.battery {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.content-area {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: 75vh;
+}
+
+.locker-panel {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.locker {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.main-screen {
+    flex: 1;
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+}
+.main-screen h2 {
+    font-size: 36px;
+    color: #5ded5d;
+}
+
+.main-screen p {
+    font-size: 24px;
+}
+
+/* Bottom status banner */
+.bottom-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    background-color: #5ded5d;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 30px;
+    font-size: 20px;
+}
+
+.connection-status {
+    font-weight: bold;
+}
+
+.battery {
+    font-weight: bold;
+}
+
+/* PIN display */
+.pin-display {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 12px;
+    background-color: #e9eef2;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 250px;
+    border-radius: 10px;
+}
+
+/* Keypad layout */
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    gap: 12px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+/* Keypad buttons */
+.keypad button {
+    height: 65px;
+    font-size: 22px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background-color: #025a1f;
+    color: white;
+    cursor: pointer;
+}
+
+.keypad button:hover {
+    background-color: #20f480;
+}
+
+/* Stack test buttons vertically */
+.test-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+}
+
+.test-buttons button {
+    width: 180px;
+    height: 55px;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+
+/* Feedback line under the PIN display */
+.pin-message {
+    min-height: 30px;
+    font-size: 20px;
+    color: #c0392b;
+}

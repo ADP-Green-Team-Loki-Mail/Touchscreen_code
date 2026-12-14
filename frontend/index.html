@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOKI Mail Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <h1>LOKI MAIL BOT</h1>
+        <img src="Logo.png" alt="Team Logo" class="team-logo">
+    </div>
+
+    <div class="content-area">
+        <!-- Filled in from the backend -->
+        <div class="locker-panel" id="lockerPanel"></div>
+
+        <!-- Screen content is rendered by script.js from the robot's state -->
+        <main class="main-screen" id="mainScreen">
+            <h2>CONNECTING TO LOKI...</h2>
+        </main>
+    </div>
+
+    <!-- Debug panel: only shown when the backend runs with LOKI_DEBUG=1 -->
+    <div class="test-buttons" id="testButtons" style="display:none">
+        <button onclick="debugSet({mode:'awaiting_pin', destination_room:'312', connected:true})">Test PIN screen</button>
+        <button onclick="debugSet({mode:'travelling', destination_room:'312'})">Test travelling screen</button>
+        <button onclick="debugSet({mode:'low_battery', battery:12})">Test low battery</button>
+        <button onclick="debugSet({connected:false})">Test connection error</button>
+        <button onclick="debugSet({connected:true})">Restore connection</button>
+        <button onclick="debugSet({mode:'lift_assistance'})">Test lift assistance</button>
+        <button onclick="debugCloseLocker()">SIMULATE LOCKER CLOSED</button>
+    </div>
+
+    <div class="bottom-banner">
+        <div class="connection-status" id="connectionStatus">🟡 Connecting...</div>
+        <div class="battery" id="batteryStatus">🔋 Battery: --%</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
